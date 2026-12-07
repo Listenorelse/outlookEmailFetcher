@@ -1,21 +1,39 @@
-MIT License
+# Noncommercial No-AI Software License 1.0
 
-Copyright (c) 2026 Victor Zhang
+Copyright (c) 2026 Zishuo Zhang
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+## 1. Permissions
+Subject to the conditions of this license, permission is granted, free of charge, to use, copy, study, modify, and redistribute this software and its associated documentation for noncommercial purposes.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+## 2. Conditions
+All copies and modified versions of the software must retain this copyright notice and the complete text of this license.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Redistributed versions must remain subject to the restrictions established by this license.
+
+## 3. Commercial Use
+Commercial use of this software, in whole or in part, is prohibited without a separate written license from the copyright holder.
+
+Commercial use includes, but is not limited to:
+
+- Selling or licensing the software for monetary compensation.
+- Incorporating the software into commercial products or services.
+- Using the software for commercial advantage or business operations.
+- Offering paid services substantially dependent upon the software.
+
+Commercial licensing arrangements may be negotiated directly with the copyright holder.
+
+## 4. Artificial Intelligence and Machine Learning
+The permissions granted under this license do not extend to using the software, its source code, documentation, or modified versions for:
+
+- Training or fine-tuning artificial intelligence or machine learning models.
+- Creating datasets intended for model training.
+- Model distillation or other processes intended to develop or improve AI models.
+
+These restrictions apply to both commercial and noncommercial activities.
+
+## 5. Reservation of Rights
+All rights not expressly granted under this license are reserved by the copyright holder. Nothing in this license limits rights independently granted by applicable law.
+
+## 6. Disclaimer
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+TO THE EXTENT PERMITTED BY APPLICABLE LAW, THE COPYRIGHT HOLDER SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE.

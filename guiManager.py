@@ -7,8 +7,9 @@ import re
 class emailFetcherGUI:
     numColumns = 5
     numRows = 20
-    def __init__(self, root):
+    def __init__(self, root, backend):
         self.root = root
+        self.backend = backend
         self.root.title("Email Fetcher")
         self.root.geometry("600x500")
         self.root.minsize(600,400)
@@ -59,9 +60,10 @@ class emailFetcherGUI:
             #mailbox label
         ttk.Label(frmSettings, text = "Mailbox").grid(row=0, column=0, sticky="w")
             #select mailbox gotten from api
-        self.mailboxSelect = ttk.Combobox(frmSettings, values=["school@example.edu", "personal@example.com"],state="readonly")
+        self.mailboxSelect = ttk.Combobox(frmSettings, values=backend.getMailboxes(),state="readonly")
         self.mailboxSelect.grid(row=1, column=0, sticky="ew")
-        self.mailboxSelect.current(0)
+        if(self.mailboxSelect["values"]):
+            self.mailboxSelect.current(0)
             #start date label
         ttk.Label(frmSettings, text="Start date").grid(row=0, column=1, sticky="w")
             #select start date

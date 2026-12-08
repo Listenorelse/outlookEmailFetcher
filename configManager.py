@@ -27,6 +27,7 @@ def loadConfig():
     return configSettings
 
 def saveConfig(config):
-    #w mode in with open automatically creates a new file if the given path doesn't exist
-    with open(CONFIG_PATH, "w", encoding="utf-8") as configFile:
-        json.dump(config, configFile, indent = 4)
+    tempPath = CONFIG_PATH.with_suffix(".tmp")
+    with open(tempPath, "w", encoding="utf-8") as configFile:
+        json.dump(config, configFile, indent=4)
+    tempPath.replace(CONFIG_PATH)

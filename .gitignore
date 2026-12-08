@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Config File and fetched emails
+config.json
+fetchedEmails/

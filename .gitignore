@@ -224,4 +224,5 @@ __marimo__/
 
 # Config File and fetched emails
 config.json
+config.tmp
 fetchedEmails/

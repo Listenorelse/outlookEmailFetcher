@@ -226,3 +226,7 @@ __marimo__/
 config.json
 config.tmp
 fetchedEmails/
+
+# Build Artifacts
+build/
+dist/

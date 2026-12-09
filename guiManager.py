@@ -1,8 +1,8 @@
 import tkinter as tk
 from tkinter import ttk
-import configManager
 from tkcalendar import DateEntry as de
-import re
+import re, os, configManager
+from exportManager import exportGrabbedEmails
 
 class emailFetcherGUI:
     numColumns = 5
@@ -163,24 +163,35 @@ class emailFetcherGUI:
         return re.fullmatch(pattern, email) is not None
 
     def fetchEmails(self):
-        if self.emailList.size() == 0:
-            self.status.set("No target emails specified.")
+        #validates user input
+        if(self.emailList.size() == 0):
+            self.status.set("No target emails specified!")
             return
 
-        if not self.mailboxSelect.get():
-            self.status.set("No mailbox selected.")
+        if(not self.mailboxSelect.get()):
+            self.status.set("No mailbox selected!")
             return
 
-        if not self.isValidDateRange():
-            self.status.set("Invalid date range.")
+        if(not self.isValidDateRange()):
+            self.status.set("Invalid date range!")
             return
 
+        #saves and retrieves current settings
         self.saveSettings()
-        self.status.set("Validation successful, ready to fetch!")
+        config = self.config
 
-    # TODO: Outlook backend integration
+        #updates the status label
+        self.status.set("Fetching emails...")
+        self.root.update_idletasks()
 
+        #retrieves the email generator from the backend
+        emails = self.backend.fetchConversations(config["accountName"], config["targetEmails"], config["startDate"], config["endDate"], includeSent=config["includeSent"], includeSubfolders=config["includeSubfolders"])
 
-root = tk.Tk()
-gui = emailFetcherGUI(root)
-root.mainloop()
+        #exports the retrieved emails
+        outputDir, emailCounter = exportGrabbedEmails(emails)
+
+        #updates the status label with the results
+        self.status.set(f"Successfully exported {emailCounter} emails.")
+
+        #opens the output directory in file explorer
+        os.startfile(outputDir)

@@ -1,7 +1,9 @@
-import configManager
+import tkinter as tk
+from guiManager import emailFetcherGUI
+from outlookCOM import OutlookCOM
 
-config = configManager.loadConfig()
-
-config["targetEmails"].append("test@example.com")
-
-configManager.saveConfig(config)
+if(__name__ == "__main__"):
+    backend = OutlookCOM()
+    root = tk.Tk()
+    gui = emailFetcherGUI(root, backend)
+    root.mainloop()
